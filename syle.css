@@ -1,0 +1,2901 @@
+.desktop {
+  background-color: #ffffff;
+  display: grid;
+  justify-items: center;
+  align-items: start;
+  width: 100vw;
+}
+
+.desktop .div {
+  background-color: #ffffff;
+  width: 1440px;
+  height: 8257px;
+  position: relative;
+}
+
+.desktop .frame {
+  position: absolute;
+  width: 1215px;
+  height: 81px;
+  top: 0;
+  left: 112px;
+}
+
+.desktop .IMAGE {
+  position: absolute;
+  width: 203px;
+  height: 28px;
+  top: 40px;
+  left: 0;
+}
+
+.desktop .navbar {
+  position: absolute;
+  width: 515px;
+  height: 38px;
+  top: 42px;
+  left: 700px;
+}
+
+.desktop .frame-2 {
+  position: absolute;
+  width: 107px;
+  height: 28px;
+  top: 0;
+  left: 398px;
+}
+
+.desktop .img {
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  top: 8px;
+  left: 94px;
+}
+
+.desktop .text-wrapper {
+  position: absolute;
+  width: 86px;
+  top: -2px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 28px;
+}
+
+.desktop .text-wrapper-2 {
+  width: 51px;
+  left: 10px;
+  position: absolute;
+  top: -2px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 28px;
+}
+
+.desktop .text-wrapper-3 {
+  width: 70px;
+  left: 102px;
+  position: absolute;
+  top: -2px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 28px;
+}
+
+.desktop .text-wrapper-4 {
+  width: 70px;
+  left: 212px;
+  position: absolute;
+  top: -2px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 28px;
+}
+
+.desktop .text-wrapper-5 {
+  width: 37px;
+  left: 322px;
+  position: absolute;
+  top: -2px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 28px;
+}
+
+.desktop .frame-3 {
+  position: absolute;
+  width: 1215px;
+  height: 685px;
+  top: 81px;
+  left: 112px;
+}
+
+.desktop .frame-4 {
+  position: absolute;
+  width: 715px;
+  height: 635px;
+  top: 25px;
+  left: 0;
+}
+
+.desktop .overlap-group-wrapper {
+  position: absolute;
+  width: 715px;
+  height: 246px;
+  top: 100px;
+  left: 0;
+}
+
+.desktop .overlap-group {
+  position: relative;
+  width: 647px;
+  height: 246px;
+  top: -8px;
+}
+
+.desktop .div-wrapper {
+  position: absolute;
+  width: 594px;
+  height: 97px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .text-wrapper-6 {
+  position: absolute;
+  width: 715px;
+  top: -1px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ff8a56;
+  font-size: 72px;
+  letter-spacing: 2.00px;
+  line-height: 82.5px;
+}
+
+.desktop .p {
+  position: absolute;
+  width: 647px;
+  top: 81px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 72px;
+  letter-spacing: 2.00px;
+  line-height: 82.5px;
+}
+
+.desktop .frame-5 {
+  position: absolute;
+  width: 372px;
+  height: 58px;
+  top: 477px;
+  left: 0;
+}
+
+.desktop .frame-6 {
+  position: absolute;
+  width: 151px;
+  height: 58px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .overlap-group-2 {
+  position: relative;
+  width: 158px;
+  height: 65px;
+}
+
+.desktop .frame-7 {
+  position: absolute;
+  width: 151px;
+  height: 58px;
+  top: 0;
+  left: 0;
+  background-color: #000000;
+}
+
+.desktop .text-wrapper-7 {
+  position: absolute;
+  width: 91px;
+  top: 16px;
+  left: 30px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 18px;
+}
+
+.desktop .frame-8 {
+  position: absolute;
+  width: 151px;
+  height: 58px;
+  top: 7px;
+  left: 7px;
+}
+
+.desktop .frame-9 {
+  position: absolute;
+  width: 151px;
+  height: 18px;
+  top: 20px;
+  left: 191px;
+}
+
+.desktop .IMAGE-2 {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  top: 2px;
+  left: 138px;
+}
+
+.desktop .text-wrapper-8 {
+  position: absolute;
+  width: 123px;
+  top: -4px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 18px;
+}
+
+.desktop .text-wrapper-9 {
+  position: absolute;
+  width: 547px;
+  top: 372px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #666666;
+  font-size: 22px;
+  letter-spacing: 0;
+  line-height: 33px;
+}
+
+.desktop .IMAGE-3 {
+  position: absolute;
+  width: 500px;
+  height: 595px;
+  top: 70px;
+  left: 716px;
+}
+
+.desktop .frame-10 {
+  position: absolute;
+  width: 862px;
+  height: 252px;
+  top: 766px;
+  left: 289px;
+}
+
+.desktop .frame-11 {
+  position: absolute;
+  width: 862px;
+  height: 32px;
+  top: 140px;
+  left: 0;
+}
+
+.desktop .IMAGE-4 {
+  position: absolute;
+  width: 141px;
+  height: 32px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .IMAGE-5 {
+  position: absolute;
+  width: 141px;
+  height: 32px;
+  top: 0;
+  left: 241px;
+}
+
+.desktop .IMAGE-6 {
+  position: absolute;
+  width: 141px;
+  height: 32px;
+  top: 0;
+  left: 481px;
+}
+
+.desktop .IMAGE-7 {
+  position: absolute;
+  width: 141px;
+  height: 32px;
+  top: 0;
+  left: 722px;
+}
+
+.desktop .text-wrapper-10 {
+  position: absolute;
+  width: 91px;
+  top: 76px;
+  left: 386px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 18px;
+}
+
+.desktop .frame-12 {
+  position: absolute;
+  width: 1098px;
+  height: 813px;
+  top: 1018px;
+  left: 171px;
+}
+
+.desktop .frame-13 {
+  position: absolute;
+  width: 810px;
+  height: 272px;
+  top: 80px;
+  left: 144px;
+}
+
+.desktop .services-wrapper {
+  position: absolute;
+  width: 139px;
+  height: 22px;
+  top: 0;
+  left: 336px;
+}
+
+.desktop .services {
+  width: 139px;
+  top: -5px;
+  left: 0;
+  color: #ff5e69;
+  font-size: 22px;
+  text-align: center;
+  letter-spacing: 4.00px;
+  line-height: 22px;
+  position: absolute;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+}
+
+.desktop .text-wrapper-11 {
+  position: absolute;
+  width: 768px;
+  top: 37px;
+  left: 21px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 54px;
+  text-align: center;
+  letter-spacing: 1.00px;
+  line-height: 59.4px;
+}
+
+.desktop .frame-14 {
+  position: absolute;
+  width: 1098px;
+  height: 381px;
+  top: 352px;
+  left: 0;
+}
+
+.desktop .frame-15 {
+  position: absolute;
+  width: 306px;
+  height: 381px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .IMAGE-8 {
+  position: absolute;
+  width: 70px;
+  height: 70px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .frame-16 {
+  position: absolute;
+  width: 306px;
+  height: 104px;
+  top: 267px;
+  left: 0;
+}
+
+.desktop .frame-17 {
+  position: absolute;
+  width: 306px;
+  height: 28px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .rectangle {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  top: 10px;
+  left: 0;
+  background-color: #000000;
+}
+
+.desktop .text-wrapper-12 {
+  position: absolute;
+  width: 135px;
+  top: -2px;
+  left: 17px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 28px;
+}
+
+.desktop .frame-18 {
+  position: absolute;
+  width: 306px;
+  height: 28px;
+  top: 38px;
+  left: 0;
+}
+
+.desktop .text-wrapper-13 {
+  position: absolute;
+  width: 228px;
+  top: -2px;
+  left: 17px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 28px;
+}
+
+.desktop .frame-19 {
+  position: absolute;
+  width: 306px;
+  height: 28px;
+  top: 76px;
+  left: 0;
+}
+
+.desktop .text-wrapper-14 {
+  position: absolute;
+  width: 202px;
+  top: -2px;
+  left: 17px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 28px;
+}
+
+.desktop .text-wrapper-15 {
+  position: absolute;
+  width: 244px;
+  top: 108px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 26.4px;
+}
+
+.desktop .faster-better {
+  position: absolute;
+  width: 252px;
+  top: 160px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #666666;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 28px;
+}
+
+.desktop .frame-20 {
+  position: absolute;
+  width: 306px;
+  height: 381px;
+  top: 0;
+  left: 396px;
+}
+
+.desktop .text-wrapper-16 {
+  position: absolute;
+  width: 59px;
+  top: -2px;
+  left: 17px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 28px;
+}
+
+.desktop .text-wrapper-17 {
+  width: 74px;
+  top: -2px;
+  left: 17px;
+  font-weight: 700;
+  color: #000000;
+  line-height: 28px;
+  position: absolute;
+  font-family: "Roboto", Helvetica;
+  font-size: 16px;
+  letter-spacing: 0;
+}
+
+.desktop .text-wrapper-18 {
+  position: absolute;
+  width: 49px;
+  top: -2px;
+  left: 17px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 28px;
+}
+
+.desktop .applications-i-m {
+  position: absolute;
+  width: 285px;
+  top: 108px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 26.4px;
+}
+
+.desktop .every-designer-needs {
+  position: absolute;
+  width: 227px;
+  top: 160px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #666666;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 28px;
+}
+
+.desktop .frame-21 {
+  position: absolute;
+  width: 306px;
+  height: 381px;
+  top: 0;
+  left: 792px;
+}
+
+.desktop .text-wrapper-19 {
+  position: absolute;
+  width: 169px;
+  top: -2px;
+  left: 17px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 28px;
+}
+
+.desktop .text-wrapper-20 {
+  position: absolute;
+  width: 197px;
+  top: -2px;
+  left: 17px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 28px;
+}
+
+.desktop .text-wrapper-21 {
+  position: absolute;
+  width: 213px;
+  top: -2px;
+  left: 17px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 28px;
+}
+
+.desktop .text-wrapper-22 {
+  position: absolute;
+  width: 247px;
+  top: 108px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 26.4px;
+}
+
+.desktop .text-wrapper-23 {
+  position: absolute;
+  width: 256px;
+  top: 160px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #666666;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 28px;
+}
+
+.desktop .overlap {
+  position: absolute;
+  width: 1440px;
+  height: 2254px;
+  top: 1831px;
+  left: 0;
+}
+
+.desktop .frame-wrapper {
+  position: absolute;
+  width: 1440px;
+  height: 1637px;
+  top: 617px;
+  left: 0;
+  background-color: #000000;
+}
+
+.desktop .frame-22 {
+  position: relative;
+  width: 1215px;
+  height: 1437px;
+  top: 200px;
+  left: 112px;
+}
+
+.desktop .frame-23 {
+  position: absolute;
+  width: 450px;
+  height: 293px;
+  top: 80px;
+  left: 0;
+}
+
+.desktop .blogs-wrapper {
+  position: absolute;
+  width: 99px;
+  height: 22px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .blogs {
+  position: absolute;
+  width: 99px;
+  top: -5px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffa84b;
+  font-size: 22px;
+  letter-spacing: 4.00px;
+  line-height: 22px;
+}
+
+.desktop .text-wrapper-24 {
+  position: absolute;
+  width: 332px;
+  top: 37px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 54px;
+  letter-spacing: 1.00px;
+  line-height: 59.4px;
+}
+
+.desktop .frame-24 {
+  position: absolute;
+  width: 450px;
+  height: 20px;
+  top: 133px;
+  left: 0;
+}
+
+.desktop .IMAGE-9 {
+  position: absolute;
+  width: 14px;
+  height: 13px;
+  top: 3px;
+  left: 82px;
+}
+
+.desktop .text-wrapper-25 {
+  width: 82px;
+  font-weight: 700;
+  color: #ffffff;
+  position: absolute;
+  top: -4px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 18px;
+}
+
+.desktop .frame-25 {
+  position: absolute;
+  width: 693px;
+  height: 1172px;
+  top: 120px;
+  left: 522px;
+}
+
+.desktop .overlap-group-3 {
+  position: absolute;
+  width: 693px;
+  height: 205px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .rectangle-2 {
+  position: absolute;
+  width: 693px;
+  height: 1px;
+  top: 204px;
+  left: 0;
+  background-color: #ffffff4c;
+}
+
+.desktop .frame-26 {
+  position: absolute;
+  width: 693px;
+  height: 204px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .frame-27 {
+  position: absolute;
+  width: 154px;
+  height: 16px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .rectangle-3 {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  top: 9px;
+  left: 103px;
+  background-color: #ffffff;
+}
+
+.desktop .text-wrapper-26 {
+  position: absolute;
+  width: 95px;
+  top: -4px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffffb2;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: 16px;
+}
+
+.desktop .text-wrapper-27 {
+  width: 45px;
+  top: -4px;
+  left: 109px;
+  font-weight: 700;
+  color: #ffffffb2;
+  font-size: 14px;
+  line-height: 16px;
+  position: absolute;
+  font-family: "Roboto", Helvetica;
+  letter-spacing: 0;
+}
+
+.desktop .text-wrapper-28 {
+  position: absolute;
+  width: 489px;
+  top: 38px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 28px;
+  letter-spacing: 0;
+  line-height: 36px;
+}
+
+.desktop .frame-28 {
+  position: absolute;
+  width: 166px;
+  height: 20px;
+  top: 153px;
+  left: 0;
+}
+
+.desktop .IMAGE-10 {
+  position: absolute;
+  width: 14px;
+  height: 13px;
+  top: 3px;
+  left: 152px;
+}
+
+.desktop .text-wrapper-29 {
+  position: absolute;
+  width: 133px;
+  top: -4px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 18px;
+}
+
+.desktop .overlap-2 {
+  position: absolute;
+  width: 693px;
+  height: 205px;
+  top: 269px;
+  left: 0;
+}
+
+.desktop .frame-29 {
+  position: absolute;
+  width: 155px;
+  height: 16px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .text-wrapper-30 {
+  width: 46px;
+  top: -4px;
+  left: 109px;
+  font-weight: 700;
+  color: #ffffffb2;
+  font-size: 15px;
+  line-height: 16px;
+  position: absolute;
+  font-family: "Roboto", Helvetica;
+  letter-spacing: 0;
+}
+
+.desktop .text-wrapper-31 {
+  position: absolute;
+  width: 574px;
+  top: 38px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 28px;
+  letter-spacing: 0;
+  line-height: 36px;
+}
+
+.desktop .overlap-3 {
+  position: absolute;
+  width: 693px;
+  height: 169px;
+  top: 538px;
+  left: 0;
+}
+
+.desktop .rectangle-4 {
+  position: absolute;
+  width: 693px;
+  height: 1px;
+  top: 168px;
+  left: 0;
+  background-color: #ffffff4c;
+}
+
+.desktop .frame-30 {
+  position: absolute;
+  width: 693px;
+  height: 168px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .text-wrapper-32 {
+  position: absolute;
+  width: 507px;
+  top: 38px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 28px;
+  letter-spacing: 0;
+  line-height: 36px;
+}
+
+.desktop .frame-31 {
+  position: absolute;
+  width: 166px;
+  height: 20px;
+  top: 117px;
+  left: 0;
+}
+
+.desktop .overlap-4 {
+  position: absolute;
+  width: 693px;
+  height: 169px;
+  top: 771px;
+  left: 0;
+}
+
+.desktop .text-wrapper-33 {
+  position: absolute;
+  width: 475px;
+  top: 38px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 28px;
+  letter-spacing: 0;
+  line-height: 36px;
+}
+
+.desktop .overlap-5 {
+  position: absolute;
+  width: 693px;
+  height: 169px;
+  top: 1004px;
+  left: 0;
+}
+
+.desktop .text-wrapper-34 {
+  width: 305px;
+  top: 38px;
+  left: 0;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 28px;
+  line-height: 36px;
+  position: absolute;
+  font-family: "Roboto", Helvetica;
+  letter-spacing: 0;
+}
+
+.desktop .frame-32 {
+  position: absolute;
+  width: 1440px;
+  height: 855px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .frame-33 {
+  position: absolute;
+  width: 1215px;
+  height: 242px;
+  top: 0;
+  left: 112px;
+}
+
+.desktop .frame-34 {
+  position: absolute;
+  width: 544px;
+  height: 162px;
+  top: 80px;
+  left: 0;
+}
+
+.desktop .frame-35 {
+  position: absolute;
+  width: 147px;
+  height: 22px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .text-wrapper-35 {
+  width: 147px;
+  top: -5px;
+  left: 0;
+  color: #b16cea;
+  font-size: 22px;
+  letter-spacing: 4.00px;
+  line-height: 22px;
+  position: absolute;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+}
+
+.desktop .frame-36 {
+  position: absolute;
+  width: 544px;
+  height: 118px;
+  top: 44px;
+  left: 0;
+}
+
+.desktop .overlap-group-4 {
+  position: relative;
+  height: 119px;
+  top: -7px;
+}
+
+.desktop .text-wrapper-36 {
+  position: absolute;
+  width: 392px;
+  top: 0;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 54px;
+  letter-spacing: 1.00px;
+  line-height: 59.4px;
+}
+
+.desktop .text-wrapper-37 {
+  position: absolute;
+  width: 544px;
+  top: 59px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 54px;
+  letter-spacing: 1.00px;
+  line-height: 59.4px;
+}
+
+.desktop .overlap-wrapper {
+  position: absolute;
+  width: 201px;
+  height: 58px;
+  top: 132px;
+  left: 1014px;
+}
+
+.desktop .overlap-6 {
+  position: relative;
+  width: 208px;
+  height: 65px;
+}
+
+.desktop .frame-37 {
+  position: absolute;
+  width: 201px;
+  height: 58px;
+  top: 0;
+  left: 0;
+  background-color: #000000;
+}
+
+.desktop .text-wrapper-38 {
+  position: absolute;
+  width: 141px;
+  top: 16px;
+  left: 30px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 18px;
+}
+
+.desktop .frame-38 {
+  position: absolute;
+  width: 201px;
+  height: 58px;
+  top: 7px;
+  left: 7px;
+}
+
+.desktop .frame-39 {
+  position: relative;
+  width: 141px;
+  height: 18px;
+  top: 20px;
+  left: 30px;
+}
+
+.desktop .frame-40 {
+  position: absolute;
+  width: 1215px;
+  height: 468px;
+  top: 307px;
+  left: 112px;
+}
+
+.desktop .frame-41 {
+  position: absolute;
+  width: 486px;
+  height: 468px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .frame-42 {
+  position: absolute;
+  width: 486px;
+  height: 468px;
+  top: 0;
+  left: 0;
+  background-color: #ffffff;
+}
+
+.desktop .frame-43 {
+  height: 468px;
+}
+
+.desktop .overlap-group-5 {
+  position: relative;
+  width: 486px;
+  height: 468px;
+}
+
+.desktop .IMAGE-11 {
+  position: absolute;
+  width: 486px;
+  height: 305px;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+}
+
+.desktop .frame-44 {
+  position: absolute;
+  width: 486px;
+  height: 163px;
+  top: 305px;
+  left: 0;
+}
+
+.desktop .frame-45 {
+  position: absolute;
+  width: 422px;
+  height: 18px;
+  top: 113px;
+  left: 32px;
+}
+
+.desktop .IMAGE-12 {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  top: 1px;
+  left: 118px;
+}
+
+.desktop .text-wrapper-39 {
+  width: 107px;
+  font-weight: 400;
+  color: #000000;
+  position: absolute;
+  top: -4px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 18px;
+}
+
+.desktop .branding-wrapper {
+  position: absolute;
+  width: 109px;
+  height: 14px;
+  top: 35px;
+  left: 32px;
+}
+
+.desktop .branding {
+  position: absolute;
+  width: 109px;
+  top: -3px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #3c46ff;
+  font-size: 14px;
+  letter-spacing: 4.00px;
+  line-height: 14px;
+}
+
+.desktop .text-wrapper-40 {
+  position: absolute;
+  width: 185px;
+  top: 63px;
+  left: 32px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 26.4px;
+}
+
+.desktop .frame-46 {
+  position: absolute;
+  width: 486px;
+  height: 468px;
+  top: 0;
+  left: 510px;
+  background-color: #ffffff;
+}
+
+.desktop .text-wrapper-41 {
+  position: absolute;
+  width: 297px;
+  top: 63px;
+  left: 32px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 26.4px;
+}
+
+.desktop .product-design-wrapper {
+  position: absolute;
+  width: 189px;
+  height: 14px;
+  top: 35px;
+  left: 32px;
+}
+
+.desktop .product-design {
+  width: 189px;
+  top: -3px;
+  color: #3c46ff;
+  font-size: 14px;
+  line-height: 14px;
+  position: absolute;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  letter-spacing: 4.00px;
+}
+
+.desktop .frame-47 {
+  position: absolute;
+  width: 486px;
+  height: 468px;
+  top: 0;
+  left: 1020px;
+  background-color: #ffffff;
+}
+
+.desktop .IMAGE-13 {
+  position: absolute;
+  width: 307px;
+  height: 305px;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+}
+
+.desktop .web-design-wrapper {
+  position: absolute;
+  width: 133px;
+  height: 14px;
+  top: 35px;
+  left: 32px;
+}
+
+.desktop .web-design {
+  position: absolute;
+  width: 133px;
+  top: -3px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #3c46ff;
+  font-size: 14px;
+  letter-spacing: 4.00px;
+  line-height: 14px;
+}
+
+.desktop .text-wrapper-42 {
+  position: absolute;
+  width: 258px;
+  top: 63px;
+  left: 32px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 26.4px;
+}
+
+.desktop .frame-48 {
+  position: absolute;
+  width: 54px;
+  height: 54px;
+  top: 494px;
+  left: 1100px;
+}
+
+.desktop .frame-49 {
+  position: absolute;
+  width: 54px;
+  height: 54px;
+  top: 494px;
+  left: 1162px;
+}
+
+.desktop .frame-50 {
+  position: absolute;
+  width: 1440px;
+  height: 1026px;
+  top: 4165px;
+  left: 0;
+}
+
+.desktop .frame-51 {
+  position: absolute;
+  width: 1215px;
+  height: 320px;
+  top: 0;
+  left: 112px;
+}
+
+.desktop .frame-52 {
+  position: absolute;
+  width: 590px;
+  height: 98px;
+  top: 80px;
+  left: 0;
+}
+
+.desktop .product-designer-wrapper {
+  position: absolute;
+  width: 290px;
+  height: 22px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .product-designer {
+  width: 290px;
+  top: -5px;
+  color: #ff5e69;
+  font-size: 22px;
+  line-height: 22px;
+  position: absolute;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  letter-spacing: 4.00px;
+}
+
+.desktop .that-s-me {
+  position: absolute;
+  width: 273px;
+  top: 32px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 54px;
+  letter-spacing: 1.00px;
+  line-height: 59.4px;
+}
+
+.desktop .over-the-past {
+  position: absolute;
+  width: 625px;
+  top: 84px;
+  left: 590px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #666666;
+  font-size: 22px;
+  letter-spacing: 0;
+  line-height: 40px;
+}
+
+.desktop .frame-53 {
+  position: absolute;
+  width: 1215px;
+  height: 706px;
+  top: 320px;
+  left: 112px;
+}
+
+.desktop .IMAGE-14 {
+  position: absolute;
+  width: 338px;
+  height: 626px;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+}
+
+.desktop .IMAGE-15 {
+  position: absolute;
+  width: 507px;
+  height: 626px;
+  top: 0;
+  left: 354px;
+  object-fit: cover;
+}
+
+.desktop .IMAGE-16 {
+  position: absolute;
+  width: 338px;
+  height: 305px;
+  top: 0;
+  left: 878px;
+  object-fit: cover;
+}
+
+.desktop .IMAGE-17 {
+  position: absolute;
+  width: 338px;
+  height: 305px;
+  top: 321px;
+  left: 878px;
+  object-fit: cover;
+}
+
+.desktop .frame-54 {
+  position: absolute;
+  width: 1215px;
+  height: 663px;
+  top: 5191px;
+  left: 112px;
+}
+
+.desktop .frame-55 {
+  position: absolute;
+  width: 583px;
+  height: 503px;
+  top: 80px;
+  left: 0;
+}
+
+.desktop .frame-56 {
+  position: absolute;
+  width: 583px;
+  height: 352px;
+  top: 116px;
+  left: 0;
+}
+
+.desktop .frame-57 {
+  position: absolute;
+  width: 583px;
+  height: 94px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .frame-58 {
+  position: absolute;
+  width: 157px;
+  height: 20px;
+  top: 34px;
+  left: 426px;
+}
+
+.desktop .IMAGE-18 {
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  top: -34px;
+  left: 132px;
+}
+
+.desktop .text-wrapper-43 {
+  width: 97px;
+  position: absolute;
+  top: -2px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #00000099;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 20.8px;
+}
+
+.desktop .rectangle-wrapper {
+  position: absolute;
+  width: 583px;
+  height: 1px;
+  top: 93px;
+  left: 0;
+  background-color: #e5e5e5;
+  overflow: hidden;
+}
+
+.desktop .rectangle-5 {
+  position: relative;
+  height: 1px;
+  left: -642px;
+  background-color: #000000;
+}
+
+.desktop .frame-59 {
+  position: absolute;
+  width: 287px;
+  height: 54px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .text-wrapper-44 {
+  position: absolute;
+  width: 219px;
+  top: -4px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 26.4px;
+}
+
+.desktop .text-wrapper-45 {
+  position: absolute;
+  width: 287px;
+  top: 32px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #00000099;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 20.8px;
+}
+
+.desktop .frame-60 {
+  position: absolute;
+  width: 583px;
+  height: 94px;
+  top: 129px;
+  left: 0;
+}
+
+.desktop .frame-61 {
+  position: absolute;
+  width: 159px;
+  height: 20px;
+  top: 34px;
+  left: 424px;
+}
+
+.desktop .IMAGE-19 {
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  top: -34px;
+  left: 134px;
+}
+
+.desktop .text-wrapper-46 {
+  width: 99px;
+  position: absolute;
+  top: -2px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #00000099;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 20.8px;
+}
+
+.desktop .frame-62 {
+  position: absolute;
+  width: 223px;
+  height: 54px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .text-wrapper-47 {
+  position: absolute;
+  width: 223px;
+  top: -4px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 26.4px;
+}
+
+.desktop .text-wrapper-48 {
+  position: absolute;
+  width: 179px;
+  top: 32px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #00000099;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 20.8px;
+}
+
+.desktop .frame-63 {
+  position: absolute;
+  width: 583px;
+  height: 94px;
+  top: 258px;
+  left: 0;
+}
+
+.desktop .frame-64 {
+  position: absolute;
+  width: 162px;
+  height: 20px;
+  top: 34px;
+  left: 421px;
+}
+
+.desktop .IMAGE-20 {
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  top: -34px;
+  left: 137px;
+}
+
+.desktop .text-wrapper-49 {
+  width: 102px;
+  position: absolute;
+  top: -2px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #00000099;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 20.8px;
+}
+
+.desktop .frame-65 {
+  position: absolute;
+  width: 290px;
+  height: 54px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .text-wrapper-50 {
+  position: absolute;
+  width: 290px;
+  top: -4px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 26.4px;
+}
+
+.desktop .text-wrapper-51 {
+  position: absolute;
+  width: 231px;
+  top: 32px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #00000099;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 20.8px;
+}
+
+.desktop .text-wrapper-52 {
+  position: absolute;
+  width: 210px;
+  top: -7px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: 36px;
+}
+
+.desktop .frame-66 {
+  position: absolute;
+  width: 583px;
+  height: 503px;
+  top: 80px;
+  left: 632px;
+}
+
+.desktop .frame-67 {
+  position: absolute;
+  width: 286px;
+  height: 54px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .IMAGE-21 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  top: 2px;
+  left: 0;
+}
+
+.desktop .frame-68 {
+  position: absolute;
+  width: 216px;
+  height: 54px;
+  top: 0;
+  left: 70px;
+}
+
+.desktop .text-wrapper-53 {
+  position: absolute;
+  width: 130px;
+  top: -4px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 26.4px;
+}
+
+.desktop .text-wrapper-54 {
+  position: absolute;
+  width: 200px;
+  top: 32px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #00000099;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 20.8px;
+}
+
+.desktop .frame-69 {
+  position: absolute;
+  width: 229px;
+  height: 20px;
+  top: 34px;
+  left: 354px;
+}
+
+.desktop .IMAGE-22 {
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  top: -34px;
+  left: 204px;
+}
+
+.desktop .text-wrapper-55 {
+  position: absolute;
+  width: 169px;
+  top: -2px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #00000099;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 20.8px;
+}
+
+.desktop .rectangle-6 {
+  position: relative;
+  height: 1px;
+  left: -641px;
+  background-color: #000000;
+}
+
+.desktop .frame-70 {
+  position: absolute;
+  width: 282px;
+  height: 54px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .frame-71 {
+  position: absolute;
+  width: 212px;
+  height: 54px;
+  top: 0;
+  left: 70px;
+}
+
+.desktop .text-wrapper-56 {
+  position: absolute;
+  width: 126px;
+  top: -4px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 26.4px;
+}
+
+.desktop .text-wrapper-57 {
+  position: absolute;
+  width: 178px;
+  top: 32px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #00000099;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 20.8px;
+}
+
+.desktop .frame-72 {
+  position: absolute;
+  width: 239px;
+  height: 20px;
+  top: 34px;
+  left: 344px;
+}
+
+.desktop .IMAGE-23 {
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  top: -34px;
+  left: 214px;
+}
+
+.desktop .text-wrapper-58 {
+  position: absolute;
+  width: 179px;
+  top: -2px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #00000099;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 20.8px;
+}
+
+.desktop .frame-73 {
+  position: absolute;
+  width: 258px;
+  height: 54px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .frame-74 {
+  position: absolute;
+  width: 188px;
+  height: 54px;
+  top: 0;
+  left: 70px;
+}
+
+.desktop .text-wrapper-59 {
+  position: absolute;
+  width: 102px;
+  top: -4px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 26.4px;
+}
+
+.desktop .text-wrapper-60 {
+  position: absolute;
+  width: 91px;
+  top: 32px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #00000099;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 20.8px;
+}
+
+.desktop .text-wrapper-61 {
+  position: absolute;
+  width: 334px;
+  top: -7px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: 36px;
+}
+
+.desktop .frame-75 {
+  position: absolute;
+  width: 1440px;
+  height: 873px;
+  top: 5854px;
+  left: 0;
+}
+
+.desktop .frame-76 {
+  position: absolute;
+  width: 1215px;
+  height: 183px;
+  top: 0;
+  left: 112px;
+}
+
+.desktop .frame-77 {
+  position: absolute;
+  width: 212px;
+  height: 24px;
+  top: 80px;
+  left: 0;
+}
+
+.desktop .frame-78 {
+  position: relative;
+  height: 22px;
+}
+
+.desktop .testimonials {
+  position: absolute;
+  width: 212px;
+  top: -5px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #4353ff;
+  font-size: 22px;
+  letter-spacing: 4.00px;
+  line-height: 22px;
+}
+
+.desktop .frame-79 {
+  position: absolute;
+  width: 500px;
+  height: 59px;
+  top: 124px;
+  left: 0;
+}
+
+.desktop .text-wrapper-62 {
+  position: absolute;
+  width: 500px;
+  top: -7px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 54px;
+  letter-spacing: 1.00px;
+  line-height: 59.4px;
+}
+
+.desktop .frame-80 {
+  position: absolute;
+  width: 1215px;
+  height: 450px;
+  top: 263px;
+  left: 112px;
+}
+
+.desktop .overlap-group-6 {
+  position: relative;
+  width: 1216px;
+  height: 450px;
+}
+
+.desktop .frame-81 {
+  position: absolute;
+  width: 1215px;
+  height: 450px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .frame-82 {
+  position: absolute;
+  width: 485px;
+  height: 450px;
+  top: 0;
+  left: 0;
+  background-image: url(https://c.animaapp.com/me3afxrtPKGrvz/img/image-12.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.desktop .frame-83 {
+  position: absolute;
+  width: 583px;
+  height: 425px;
+  top: 25px;
+  left: 632px;
+}
+
+.desktop .IMAGE-24 {
+  position: absolute;
+  width: 45px;
+  height: 45px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .jade-helped-us-build {
+  width: 565px;
+  top: 76px;
+  font-size: 36px;
+  line-height: 46.8px;
+  position: absolute;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  letter-spacing: 0;
+}
+
+.desktop .frame-84 {
+  position: absolute;
+  width: 583px;
+  height: 48px;
+  top: 377px;
+  left: 0;
+}
+
+.desktop .text-wrapper-63 {
+  width: 122px;
+  top: -4px;
+  font-size: 20px;
+  line-height: 20px;
+  position: absolute;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  letter-spacing: 0;
+}
+
+.desktop .text-wrapper-64 {
+  position: absolute;
+  width: 196px;
+  top: 24px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 18px;
+}
+
+.desktop .frame-85 {
+  position: absolute;
+  width: 54px;
+  height: 54px;
+  top: 396px;
+  left: 1112px;
+}
+
+.desktop .frame-86 {
+  position: absolute;
+  width: 54px;
+  height: 54px;
+  top: 396px;
+  left: 1162px;
+}
+
+.desktop .frame-87 {
+  position: absolute;
+  width: 1440px;
+  height: 811px;
+  top: 6727px;
+  left: 0;
+  background-color: #000000;
+}
+
+.desktop .frame-88 {
+  position: absolute;
+  width: 58px;
+  height: 24px;
+  top: 82px;
+  left: 578px;
+}
+
+.desktop .text-wrapper-65 {
+  position: absolute;
+  width: 58px;
+  top: -5px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ff8a56;
+  font-size: 22px;
+  letter-spacing: 4.00px;
+  line-height: 22px;
+}
+
+.desktop .frame-89 {
+  position: absolute;
+  width: 736px;
+  height: 59px;
+  top: 126px;
+  left: 240px;
+}
+
+.desktop .text-wrapper-66 {
+  position: absolute;
+  width: 736px;
+  top: -7px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 54px;
+  letter-spacing: 1.00px;
+  line-height: 59.4px;
+}
+
+.desktop .frame-90 {
+  position: absolute;
+  width: 1215px;
+  height: 428px;
+  top: 303px;
+  left: 112px;
+}
+
+.desktop .frame-91 {
+  position: absolute;
+  width: 583px;
+  height: 428px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .overlap-group-7 {
+  position: absolute;
+  width: 584px;
+  height: 83px;
+  top: 27px;
+  left: 0;
+}
+
+.desktop .frame-92 {
+  position: absolute;
+  width: 583px;
+  height: 82px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .frame-93 {
+  position: relative;
+  height: 31px;
+}
+
+.desktop .text-wrapper-67 {
+  position: absolute;
+  width: 437px;
+  top: -1px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0.30px;
+  line-height: 31.2px;
+}
+
+.desktop .IMAGE-25 {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  top: 3px;
+  left: 560px;
+}
+
+.desktop .rectangle-7 {
+  position: absolute;
+  width: 583px;
+  height: 1px;
+  top: 82px;
+  left: 0;
+  background-color: #e5e5e54c;
+}
+
+.desktop .overlap-7 {
+  position: absolute;
+  width: 584px;
+  height: 83px;
+  top: 140px;
+  left: 0;
+}
+
+.desktop .text-wrapper-68 {
+  position: absolute;
+  width: 282px;
+  top: -1px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0.30px;
+  line-height: 31.2px;
+}
+
+.desktop .overlap-8 {
+  position: absolute;
+  width: 584px;
+  height: 83px;
+  top: 247px;
+  left: 0;
+}
+
+.desktop .text-wrapper-69 {
+  position: absolute;
+  width: 372px;
+  top: -1px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0.30px;
+  line-height: 31.2px;
+}
+
+.desktop .overlap-9 {
+  position: absolute;
+  width: 584px;
+  height: 83px;
+  top: 354px;
+  left: 0;
+}
+
+.desktop .text-wrapper-70 {
+  position: absolute;
+  width: 465px;
+  top: -1px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0.30px;
+  line-height: 31.2px;
+}
+
+.desktop .frame-94 {
+  position: absolute;
+  width: 583px;
+  height: 428px;
+  top: 0;
+  left: 632px;
+}
+
+.desktop .text-wrapper-71 {
+  position: absolute;
+  width: 377px;
+  top: -1px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0.30px;
+  line-height: 31.2px;
+}
+
+.desktop .text-wrapper-72 {
+  position: absolute;
+  width: 470px;
+  top: -1px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0.30px;
+  line-height: 31.2px;
+}
+
+.desktop .text-wrapper-73 {
+  position: absolute;
+  width: 518px;
+  top: -1px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0.30px;
+  line-height: 31.2px;
+}
+
+.desktop .text-wrapper-74 {
+  position: absolute;
+  width: 558px;
+  top: -1px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0.30px;
+  line-height: 31.2px;
+}
+
+.desktop .frame-95 {
+  position: absolute;
+  width: 1440px;
+  height: 719px;
+  top: 7538px;
+  left: 0;
+  background-color: #000000;
+}
+
+.desktop .frame-96 {
+  position: relative;
+  width: 1215px;
+  height: 719px;
+  left: 112px;
+}
+
+.desktop .frame-97 {
+  position: absolute;
+  width: 929px;
+  height: 141px;
+  top: 184px;
+  left: 0;
+}
+
+.desktop .text-wrapper-75 {
+  position: absolute;
+  width: 929px;
+  top: -7px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 54px;
+  letter-spacing: 1.00px;
+  line-height: 59.4px;
+}
+
+.desktop .frame-98 {
+  position: absolute;
+  width: 466px;
+  height: 70px;
+  top: 63px;
+  left: 0;
+}
+
+.desktop .let-s-get-on-a-call-wrapper {
+  position: relative;
+  height: 70px;
+}
+
+.desktop .let-s-get-on-a-call {
+  position: absolute;
+  width: 466px;
+  top: -1px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #3c46ff;
+  font-size: 54px;
+  letter-spacing: 0.50px;
+  line-height: 59.4px;
+}
+
+.desktop .frame-99 {
+  position: absolute;
+  width: 923px;
+  height: 22px;
+  top: 677px;
+  left: 0;
+}
+
+.desktop .text-wrapper-76 {
+  position: absolute;
+  width: 103px;
+  top: -1px;
+  left: 160px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #8a95ad;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 20.8px;
+}
+
+.desktop .text-wrapper-77 {
+  width: 77px;
+  top: -1px;
+  left: 364px;
+  font-weight: 400;
+  color: #8a95ad;
+  line-height: 20.8px;
+  position: absolute;
+  font-family: "Roboto", Helvetica;
+  font-size: 16px;
+  letter-spacing: 0;
+}
+
+.desktop .text-wrapper-78 {
+  position: absolute;
+  width: 150px;
+  top: -1px;
+  left: 452px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #8a95ad;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 20.8px;
+}
+
+.desktop .text-wrapper-79 {
+  position: absolute;
+  width: 100px;
+  top: -1px;
+  left: 614px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #8a95ad;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 20.8px;
+}
+
+.desktop .text-wrapper-80 {
+  position: absolute;
+  width: 90px;
+  top: -1px;
+  left: 728px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #8a95ad;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 20.8px;
+}
+
+.desktop .text-wrapper-81 {
+  position: absolute;
+  width: 93px;
+  top: -1px;
+  left: 830px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #8a95ad;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 20.8px;
+}
+
+.desktop .text-wrapper-82 {
+  position: absolute;
+  width: 102px;
+  top: -2px;
+  left: 262px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #8a95ad;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 22.4px;
+}
+
+.desktop .text-wrapper-83 {
+  width: 13px;
+  left: 602px;
+  position: absolute;
+  top: -2px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #8a95ad;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 22.4px;
+}
+
+.desktop .text-wrapper-84 {
+  width: 13px;
+  left: 818px;
+  position: absolute;
+  top: -2px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #8a95ad;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 22.4px;
+}
+
+.desktop .text-wrapper-85 {
+  width: 10px;
+  left: 442px;
+  position: absolute;
+  top: -2px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #8a95ad;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 22.4px;
+}
+
+.desktop .text-wrapper-86 {
+  position: absolute;
+  width: 159px;
+  top: -2px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #8a95ad;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 22.4px;
+}
+
+.desktop .text-wrapper-87 {
+  width: 13px;
+  left: 714px;
+  position: absolute;
+  top: -2px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #8a95ad;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 22.4px;
+}
+
+.desktop .frame-100 {
+  position: absolute;
+  width: 1215px;
+  height: 146px;
+  top: 405px;
+  left: 0;
+}
+
+.desktop .frame-101 {
+  position: absolute;
+  width: 375px;
+  height: 146px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .IMAGE-26 {
+  position: absolute;
+  width: 203px;
+  height: 28px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .text-wrapper-88 {
+  width: 325px;
+  top: 41px;
+  left: 0;
+  font-weight: 400;
+  color: #666666;
+  font-size: 16px;
+  line-height: 28px;
+  position: absolute;
+  font-family: "Roboto", Helvetica;
+  letter-spacing: 0;
+}
+
+.desktop .frame-102 {
+  position: absolute;
+  width: 375px;
+  height: 36px;
+  top: 80px;
+  left: 0;
+}
+
+.desktop .IMAGE-27 {
+  position: absolute;
+  width: 30px;
+  height: 21px;
+  top: 7px;
+  left: 0;
+}
+
+.desktop .text-wrapper-89 {
+  position: absolute;
+  width: 141px;
+  top: -1px;
+  left: 36px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 400;
+  color: #5c5c5c;
+  font-size: 17px;
+  letter-spacing: 0;
+  line-height: 36px;
+}
+
+.desktop .frame-103 {
+  position: absolute;
+  width: 485px;
+  height: 134px;
+  top: 0;
+  left: 730px;
+}
+
+.desktop .text-wrapper-90 {
+  position: absolute;
+  width: 53px;
+  top: -4px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 18px;
+}
+
+.desktop .text-wrapper-91 {
+  position: absolute;
+  width: 95px;
+  top: -4px;
+  left: 390px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 18px;
+}
+
+.desktop .text-wrapper-92 {
+  position: absolute;
+  width: 40px;
+  top: 54px;
+  left: 196px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 18px;
+}
+
+.desktop .text-wrapper-93 {
+  position: absolute;
+  width: 72px;
+  top: 112px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 18px;
+}
+
+.desktop .text-wrapper-94 {
+  position: absolute;
+  width: 63px;
+  top: 112px;
+  left: 390px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 18px;
+}
+
+.desktop .text-wrapper-95 {
+  position: absolute;
+  width: 72px;
+  top: 54px;
+  left: 0;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 18px;
+}
+
+.desktop .text-wrapper-96 {
+  position: absolute;
+  width: 86px;
+  top: 112px;
+  left: 196px;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 18px;
+}
+
+.desktop .text-wrapper-97 {
+  width: 71px;
+  top: 54px;
+  left: 390px;
+  color: #ffffff;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 18px;
+  position: absolute;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+}
+
+.desktop .text-wrapper-98 {
+  width: 73px;
+  top: -4px;
+  left: 196px;
+  color: #ffffff;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 18px;
+  position: absolute;
+  font-family: "Roboto", Helvetica;
+  font-weight: 700;
+}
+/* Original CSS code should be injected here */
+
+.desktop {
+  background-color: #ffffff;
+  display: grid;
+  justify-items: center;
+  align-items: start;
+  width: 100vw;
+}
+
+.desktop .div {
+  background-color: #ffffff;
+  width: 1440px;
+  height: 8257px;
+  position: relative;
+}
+
+/* Add semantic improvements and accessibility enhancements */
+.desktop a {
+  text-decoration: none;
+  color: inherit;
+  transition: opacity 0.3s ease;
+}
+
+.desktop a:hover {
+  opacity: 0.8;
+}
+
+.desktop button {
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  padding: 0;
+}
+
+.desktop summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.desktop summary::-webkit-details-marker {
+  display: none;
+}
+
+.desktop details[open] .IMAGE-25 {
+  transform: rotate(180deg);
+}
+
+/* Improve form elements */
+.desktop input,
+.desktop textarea,
+.desktop button {
+  font-family: "Roboto", Helvetica;
+}
+
+/* Add focus states for accessibility */
+.desktop a:focus,
+.desktop button:focus,
+.desktop summary:focus {
+  outline: 2px solid #4a90e2;
+}
+
+/* Add responsive improvements */
+@media (max-width: 1440px) {
+  .desktop .div {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .desktop .frame-3,
+  .desktop .frame-10,
+  .desktop .frame-12,
+  .desktop .frame-32,
+  .desktop .frame-22,
+  .desktop .frame-50,
+  .desktop .frame-54,
+  .desktop .frame-75,
+  .desktop .frame-87,
+  .desktop .frame-95 {
+    padding: 0 20px;
+  }
+}
